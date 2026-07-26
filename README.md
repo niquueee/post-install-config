@@ -30,39 +30,62 @@ This lab focuses on the intial configuration of the osTicket help desk environme
 
 <h2>Introduction</h2>
 <p>
-Rather than documenting every installation step, I've included screenshots of the completed deployment to highlight the successful configuration and functionality of the environment. 
+Rather than documenting every configuration step, I've included screenshots highlighting the key administrative configurations completed to prepare the osTicket environment for managing users, agents, departments, and support workflows. 
 </p>
 
-<h2>Successful Installation</h2>
+<h2>Role Configuration</h2>
 <p>
-The installation completed successfully, confirming that IIS, PHP, MySQL, and all required dependencies were configured correctly. 
-</p>
-
-<p>
-<img <img width="854" height="663" alt="Screenshot 2026-07-21 at 1 45 55 PM" src="https://github.com/user-attachments/assets/1489e982-a204-4be1-a941-e418bf315618" />
-
-<h2>End User Portal</h2>
-<p>
-The customer-facing portal where users can submit, view, and manage support tickets after the application has been deployed
+Created a new administrative role to define and manage permission levels within the osTicket environment. 
 </p>
 
 <p>
-<img <img width="873" height="506" alt="Screenshot 2026-07-21 at 2 06 54 PM" src="https://github.com/user-attachments/assets/221dde10-423b-40f0-aea8-ed77b6fc88e9" />
+<img <img width="967" height="388" alt="Screenshot 2026-07-21 at 2 22 18 PM" src="https://github.com/user-attachments/assets/28a63b3d-f95f-49ed-a8a6-0ee8cc1cc97f" />
 
-
-<h2>Admin Panel</h2>
+<h2>Role Permissions</h2>
 <p>
-The adminstrative interface used by help desk staff to manage tickets, users, agents,departments, and overall system configuration. 
-</p>
+Configured custom permissions for the administrative role to control access to help desk management features. </p>
 
 <p>
-<img <<img width="998" height="380" alt="Screenshot 2026-07-21 at 2 07 03 PM" src="https://github.com/user-attachments/assets/0e2ec51c-b7a4-4d8b-841c-04bb7fe97a0e" />
+<img <<img width="953" height="481" alt="Screenshot 2026-07-21 at 2 22 44 PM" src="https://github.com/user-attachments/assets/543bf4fb-f7c5-4384-8843-fa173288e493" />
 
-<h2>Azure Virtual Machine</h2>
+<h2>Department Configuration</h2>
 <p>
-The Windows 11 Azure Virtual Machine that served as the host environment for deploying and configuring the osTicket help desk application. 
-</p>
+Added the SysAdmins department to organize agents and manage ticket ownership and visibility. </p>
 
 <p>
-<img <<<img width="883" height="435" alt="Screenshot 2026-07-21 at 12 21 26 PM" src="https://github.com/user-attachments/assets/a51b4d8d-61ac-4d81-89e3-008fa88dbe6d" />
- />
+<img <<<img width="959" height="327" alt="Screenshot 2026-07-21 at 2 26 45 PM" src="https://github.com/user-attachments/assets/5265ea7d-fc75-4665-b375-017507f291c5" />
+
+<h2>Team Configuration</h2>
+<p>
+Created the Online Banking team to enable collaboration between agents across departments. </p>
+
+<p>
+<img <<img width="945" height="584" alt="Screenshot 2026-07-21 at 2 28 07 PM" src="https://github.com/user-attachments/assets/d81ba820-e544-4f01-ad82-4db32ccc494e" />
+
+<h2>Agent Accounts</h2>
+<p>
+Created two support agent accounts, Jane and John Doe, and assigned them to their respective departments. </p>
+
+<p>
+<img <<img width="965" height="435" alt="Screenshot 2026-07-21 at 2 33 31 PM" src="https://github.com/user-attachments/assets/87118588-d42c-408b-bc2e-a0e1c0c9c78c" />
+
+<h2>End User Account</h2>
+<p>
+Added Karen as an end user to simulate customer interactions and support ticket submissions </p>
+
+<p>
+<img <<img width="1006" height="432" alt="Screenshot 2026-07-21 at 2 35 44 PM" src="https://github.com/user-attachments/assets/7e62adba-f4d2-485a-bdc1-fd4156ffd158" />
+
+<h2>Service Level Agreements</h2>
+<p>
+Configured three Service Level Agreements (SLAs) to define response time expectations based on ticket priority. </p>
+
+<p>
+<img <<img width="991" height="325" alt="Screenshot 2026-07-21 at 2 39 47 PM" src="https://github.com/user-attachments/assets/4d3f4d9e-9aad-4621-84dd-986ee8bdfc24" />
+
+<h2>Help Topics</h2>
+<p>
+Created help topics to categorize incoming support requests and improve ticket routing within the help desk system. </p>
+
+<p>
+<img <<<img width="1052" height="629" alt="Screenshot 2026-07-21 at 2 43 07 PM" src="https://github.com/user-attachments/assets/20a70db4-f523-4cfe-8803-249ba36bc2dd" />
